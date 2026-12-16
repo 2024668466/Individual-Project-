@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="title_history">Saved Bills</string>
+    <string name="title_detail">Bill Details</string>
+    <string name="title_about">About</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- Main screen -->
+    <string name="notice_main">How to use: pick a month, type the electricity units used (1 – 1000 kWh), slide the rebate (0% – 5%), then tap Calculate. Tap Save to keep the result.</string>
+    <string name="lbl_month">Month</string>
+    <string name="hint_units">Electricity used (kWh)</string>
+    <string name="helper_units">Enter a whole number from 1 to 1000</string>
+    <string name="lbl_rebate_help">Slide to choose rebate (0% – 5%)</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_history">View Saved Bills</string>
+    <string name="btn_clear">Clear</string>
+    <string name="lbl_total">Total charges</string>
+    <string name="lbl_final">Final cost after rebate</string>
+    <string name="menu_about">About</string>
+
+    <!-- Messages -->
+    <string name="err_units_empty">Please enter the electricity units used.</string>
+    <string name="err_units_range">Units must be a whole number between 1 and 1000 kWh.</string>
+    <string name="msg_saved">Saved to database</string>
+    <string name="msg_updated">Bill updated</string>
+    <string name="msg_deleted">Bill deleted</string>
+
+    <!-- History / detail -->
+    <string name="empty_history">No saved bills yet.\nGo back, calculate a bill and tap Save.</string>
+    <string name="notice_history">Tap a bill to view, edit or delete it.</string>
+    <string name="notice_detail">Change the month, units or rebate, then tap Update. Results recalculate automatically.</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="dlg_delete_title">Delete this bill?</string>
+    <string name="dlg_delete_msg">This cannot be undone.</string>
+
+    <!-- About page: EDIT THESE WITH YOUR OWN DETAILS -->
+    <string name="about_name">YOUR FULL NAME HERE</string>
+    <string name="about_student_id">Student ID: 2024XXXXXX</string>
+    <string name="about_course">ICT602 – Mobile Technology and Development</string>
+    <string name="about_copyright">© 2026 YOUR FULL NAME. All rights reserved.</string>
+    <string name="about_url">https://github.com/YOUR-USERNAME/ElectricityBillEstimator</string>
+    <string name="about_desc">Electricity Bill Estimator calculates your monthly electricity bill using block tariff rates, applies your rebate, and saves every result to a local database.</string>
+    <string name="about_howto_title">How to use this app</string>
+    <string name="about_howto">1. On the main page, choose the month.\n2. Enter the units used in kWh (1 – 1000).\n3. Slide the rebate percentage (0% – 5%).\n4. Tap Calculate to see Total charges and Final cost on the same page.\n5. Tap Save to store the result in the local database.\n6. Tap View Saved Bills to see the list (month and final cost).\n7. Tap any item in the list to see full details, then Update or Delete it.\n8. Tap Clear to reset the form.\n\nTariff (sen/kWh):\n• 1 – 200 kWh: 21.8\n• 201 – 300 kWh: 33.4\n• 301 – 600 kWh: 51.6\n• 601 – 1000 kWh: 54.6\n\nFinal cost = Total charges − (Total charges × Rebate %)</string>
+    <string name="about_website_label">Application website:</string>
+</resources>
